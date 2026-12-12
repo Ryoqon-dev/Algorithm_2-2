@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.vscode/
+
+# 로컬 수업 자료와 발표 원본. 공개용 문서만 docs/에 포함합니다.
+/*.docx
+/*.pdf
+/*.pptx
+/알고리즘_발표영상.mp4
+/알고리즘_팀프로젝트_자료소스모음.zip
+/유튜브썸네일이미지.png
